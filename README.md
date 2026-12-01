@@ -1,31 +1,36 @@
-Hi, I'm Narasimha 👋
+# Hi, I'm Narasimha 👋
 
-I help small businesses stop copy-pasting: forms, CRM, database and AI connected with n8n and .NET.
+**I help small businesses stop copy-pasting: forms, CRM, database and AI connected with n8n and .NET.**
 
 25 years building business software (Honeywell, US healthcare platforms). Now freelancing in workflow automation, .NET APIs and practical AI with clear limits on what data it sees.
 
-What I build
-Workflow automation: n8n workflows that connect forms, email, CRMs, spreadsheets and databases, with error alerts so nothing fails silently
-.NET APIs and business apps: ASP.NET Core Web APIs with validation, logging, tests, Docker and CI
-AI integration with guardrails: lead triage, summaries and classification, with personal data masked, fixed output formats and a human fallback
-Database and API work: SQL performance tuning (SQL Server, PostgreSQL, MySQL), payment webhooks, third-party integrations
-Featured project
+## What I build
 
-ServiceDesk: a lead-to-payment system for a demo coaching business, built in public over 15 days.
+- **Workflow automation:** n8n workflows that connect forms, email, CRMs, spreadsheets and databases, with error alerts so nothing fails silently
+- **.NET APIs and business apps:** ASP.NET Core Web APIs with validation, logging, tests, Docker and CI
+- **AI integration with guardrails:** lead triage, summaries and classification, with personal data masked, fixed output formats and a human fallback
+- **Database and API work:** SQL performance tuning (SQL Server, PostgreSQL, MySQL), payment webhooks, third-party integrations
 
-Case study	Result
-.NET API (ASP.NET Core, PostgreSQL, Docker, CI)	24 documented endpoints, 47 automated tests
-n8n lead automation	First reply to a new enquiry in under a minute, no manual CRM entry
-Razorpay payments	Signed, idempotent webhooks; bookings marked Paid automatically
-AI lead triage	20/20 on a labelled test set; no contact details sent to the AI
-SQL tuning	Dashboard query 5x faster (70 ms → 14 ms)
-Tech
+## Featured project
 
-C# ASP.NET Core EF Core PostgreSQL SQL Server MySQL n8n Docker GitHub Actions Microsoft.Extensions.AI Gemini OpenAI Next.js
+**[ServiceDesk](https://github.com/narasimhasn06/servicedesk)**: a lead-to-payment system for a demo coaching business, built in public over 15 days.
 
-Work with me
-🌐 Portfolio: narasimha-automation.vercel.app
-📅 Book a free intro call: cal.com/narasimha-murthy-sn/intro-call
-💼 LinkedIn: linkedin.com/in/narasimha-murthy-sn
-🟢 Fiverr: fiverr.com/narasimhasn
-✉️ narasimha.automation@outlook.com
+| Case study | Result |
+|---|---|
+| .NET API (ASP.NET Core, PostgreSQL, Docker, CI) | 24 documented endpoints, 47 automated tests |
+| n8n lead automation | First reply to a new enquiry in under a minute, no manual CRM entry |
+| Razorpay payments | Signed, idempotent webhooks; bookings marked Paid automatically |
+| AI lead triage | 20/20 on a labelled test set; no contact details sent to the AI |
+| SQL tuning | Dashboard query 5x faster (70 ms → 14 ms) |
+
+## Tech
+
+`C#` `ASP.NET Core` `EF Core` `PostgreSQL` `SQL Server` `MySQL` `n8n` `Docker` `GitHub Actions` `Microsoft.Extensions.AI` `Gemini` `OpenAI` `Next.js`
+
+## Work with me
+
+- 🌐 Portfolio: [narasimha-automation.vercel.app](https://narasimha-automation.vercel.app)
+- 📅 Book a free intro call: [cal.com/narasimha-murthy-sn/intro-call](https://cal.com/narasimha-murthy-sn/intro-call)
+- 💼 LinkedIn: [linkedin.com/in/narasimha-murthy-sn](https://www.linkedin.com/in/narasimha-murthy-sn)
+- 🟢 Fiverr: [fiverr.com/narasimhasn](https://www.fiverr.com/narasimhasn)
+- ✉️ narasimha.automation@outlook.com
