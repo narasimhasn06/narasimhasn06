@@ -11,15 +11,22 @@
 - **AI integration with guardrails:** lead triage, summaries and classification, with personal data masked, fixed output formats and a human fallback
 - **Database and API work:** SQL performance tuning (SQL Server, PostgreSQL, MySQL), payment webhooks, third-party integrations
 
-## Featured project
+## Featured projects
 
 ### ClaimsDesk: AI claims document automation
-AI reads insurance payment documents (EOBs), code checks them, and a person approves the doubtful ones. **Phase 2 shipped:** patient SMS and WhatsApp (Twilio), Razorpay payments with a signed, replay-safe webhook, an AI assistant for staff that cites claims (15/15), PDF and Excel reports, and the Claims service on Postgres, SQL Server and MySQL.
+AI reads insurance payment documents (EOBs), code checks them, and a person approves the doubtful ones. **Phase 2 shipped:**
 
-- 180/180 fields read correctly on 15 test documents · 248 + 5 end-to-end tests in CI on every push
-- [Live demo](https://claimsdesk-iota.vercel.app) (read-only, fake data) · [4-min walkthrough](https://youtu.be/Zo57JuzoX4Q) · [Code](https://github.com/narasimhasn06/claimsdesk) · [Release v2.0.0](https://github.com/narasimhasn06/claimsdesk/releases/tag/v2.0.0)
+- Patient SMS and WhatsApp (Twilio), with quiet hours and STOP
+- Razorpay payments with a signed, replay-safe webhook and receipts
+- An AI assistant for staff that cites claims and refuses off-topic questions (15/15)
+- PDF and Excel reports; the Claims service on Postgres, SQL Server and MySQL
 
-**[ServiceDesk](https://github.com/narasimhasn06/servicedesk)**: a lead-to-payment system for a demo coaching business, built in public over 15 days.
+**Results:** 180/180 fields read correctly on 15 test documents · 248 + 5 end-to-end tests in CI on every push
+
+[Live demo](https://claimsdesk-iota.vercel.app) (read-only, fake data) · [4-min walkthrough](https://youtu.be/Zo57JuzoX4Q) · [Code](https://github.com/narasimhasn06/claimsdesk) · [Release v2.0.0](https://github.com/narasimhasn06/claimsdesk/releases/tag/v2.0.0)
+
+### ServiceDesk: lead-to-payment automation
+A lead-to-payment system for a demo coaching business, built in public over 15 days. [Code](https://github.com/narasimhasn06/servicedesk) · [Walkthrough](https://youtu.be/DUWLKxACOVs)
 
 | Case study | Result |
 |---|---|
@@ -31,7 +38,7 @@ AI reads insurance payment documents (EOBs), code checks them, and a person appr
 
 ## Tech
 
-`C#` `ASP.NET Core` `EF Core` `PostgreSQL` `SQL Server` `MySQL` `n8n` `Docker` `GitHub Actions` `Microsoft.Extensions.AI` `Gemini` `OpenAI` `Next.js`
+`C#` `ASP.NET Core` `EF Core` `PostgreSQL` `SQL Server` `MySQL` `React` `n8n` `Docker` `GitHub Actions` `Playwright` `Microsoft.Extensions.AI` `Gemini` `OpenAI` `Twilio` `Razorpay` `Next.js`
 
 ## Work with me
 
