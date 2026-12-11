@@ -13,6 +13,12 @@
 
 ## Featured project
 
+### ClaimsDesk: AI claims document automation
+AI reads insurance payment documents (EOBs), code checks them, and a person approves the doubtful ones. **Phase 2 shipped:** patient SMS and WhatsApp (Twilio), Razorpay payments with a signed, replay-safe webhook, an AI assistant for staff that cites claims (15/15), PDF and Excel reports, and the Claims service on Postgres, SQL Server and MySQL.
+
+- 180/180 fields read correctly on 15 test documents · 248 + 5 end-to-end tests in CI on every push
+- [Live demo](https://claimsdesk-iota.vercel.app) (read-only, fake data) · [4-min walkthrough](https://youtu.be/Zo57JuzoX4Q) · [Code](https://github.com/narasimhasn06/claimsdesk) · [Release v2.0.0](https://github.com/narasimhasn06/claimsdesk/releases/tag/v2.0.0)
+
 **[ServiceDesk](https://github.com/narasimhasn06/servicedesk)**: a lead-to-payment system for a demo coaching business, built in public over 15 days.
 
 | Case study | Result |
