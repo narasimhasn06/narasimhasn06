@@ -13,9 +13,13 @@
 
 ## Featured projects
 
-**[GrowthDesk](https://github.com/narasimhasn06/growthdesk)**: AI growth hub. Leads from five sources, one inbox across five channels, AI drafts a person approves, consent-safe journeys. 
+### GrowthDesk: AI growth hub for leads and messages
 
-[Live demo](https://growthdesk.narasimhasn.com) · [Video](https://youtu.be/q33RtaTsroM)
+Leads from five sources, one inbox across five channels, AI drafts a person approves, consent-safe journeys.
+
+**Results:** first reply to a new lead in under a minute (live) · AI evaluation 89/100 · 245 tests and a deploy job on every push
+
+[Live demo](https://growthdesk.narasimhasn.com) (read-only, fake data) · [4-min walkthrough](https://youtu.be/q33RtaTsroM) · [Code](https://github.com/narasimhasn06/growthdesk)
 
 ### ClaimsDesk: AI claims document automation
 AI reads insurance payment documents (EOBs), code checks them, and a person approves the doubtful ones. **Phase 2 shipped:**
@@ -46,7 +50,7 @@ A lead-to-payment system for a demo coaching business, built in public over 15 d
 
 ## Work with me
 
-- 🌐 Portfolio: [narasimha-automation.vercel.app](https://narasimha-automation.vercel.app)
+- 🌐 Portfolio: [narasimhasn.com](https://narasimhasn.com)
 - 📅 Book a free intro call: [cal.com/narasimha-murthy-sn/intro-call](https://cal.com/narasimha-murthy-sn/intro-call)
 - 💼 LinkedIn: [linkedin.com/in/narasimha-murthy-sn](https://www.linkedin.com/in/narasimha-murthy-sn)
 - 🟢 Fiverr: [fiverr.com/narasimhasn](https://www.fiverr.com/narasimhasn)
