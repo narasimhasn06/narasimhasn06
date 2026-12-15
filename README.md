@@ -13,6 +13,10 @@
 
 ## Featured projects
 
+**[GrowthDesk](https://github.com/narasimhasn06/growthdesk)**: AI growth hub. Leads from five sources, one inbox across five channels, AI drafts a person approves, consent-safe journeys. 
+
+[Live demo](https://growthdesk.narasimhasn.com) · [Video](https://youtu.be/q33RtaTsroM)
+
 ### ClaimsDesk: AI claims document automation
 AI reads insurance payment documents (EOBs), code checks them, and a person approves the doubtful ones. **Phase 2 shipped:**
 
