@@ -13,13 +13,18 @@
 
 ## Featured projects
 
-### GrowthDesk: AI growth hub for leads and messages
+### GrowthDesk: AI growth hub for leads, messages and calls
 
-Leads from five sources, one inbox across five channels, AI drafts a person approves, consent-safe journeys.
+Leads from five sources, one inbox across five channels, AI drafts a person approves, consent-safe journeys. **Phase 2 shipped:**
 
-**Results:** first reply to a new lead in under a minute (live) · AI evaluation 89/100 · 245 tests and a deploy job on every push
+- An AI voice receptionist (ElevenLabs) that books and cancels valuations in the CRM diary
+- Every call filed with an AI summary, action items and a follow-up draft that waits for approval
+- A WhatsApp and Telegram bot in Arabic and English that hands over to staff
+- An AI texter that qualifies new leads and hands prices, legal or upset replies to a person
 
-[Live demo](https://growthdesk.narasimhasn.com) (read-only, fake data) · [4-min walkthrough](https://youtu.be/q33RtaTsroM) · [Code](https://github.com/narasimhasn06/growthdesk)
+**Results:** AI evaluation 90/100 vs 75 for rules alone · AI cost under $0.001 a call · 409 + 11 end-to-end tests in CI on every push
+
+[Live demo](https://growthdesk.narasimhasn.com) (read-only, fake data) · [Phase 1 walkthrough](https://youtu.be/q33RtaTsroM) · [Phase 2 walkthrough](https://youtu.be/cu-nzI5Ehmw) · [Code](https://github.com/narasimhasn06/growthdesk) · [Release v2.0.0](https://github.com/narasimhasn06/growthdesk/releases/tag/v2.0.0)
 
 ### ClaimsDesk: AI claims document automation
 AI reads insurance payment documents (EOBs), code checks them, and a person approves the doubtful ones. **Phase 2 shipped:**
