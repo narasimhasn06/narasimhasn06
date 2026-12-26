@@ -13,6 +13,12 @@
 
 ## Featured projects
 
+### SignalDesk: an AI content employee
+Reads the AI news every morning, checks the sources, writes the post, makes the Short, and publishes only after approval.
+
+[Live demo](https://signaldesk.narasimhasn.com) · [2-minute video](https://youtu.be/SQ6li9jQ6_A) · [Code](https://github.com/narasimhasn06/signaldesk)
+
+
 ### GrowthDesk: AI growth hub for leads, messages and calls
 
 Leads from five sources, one inbox across five channels, AI drafts a person approves, consent-safe journeys. **Phase 2 shipped:**
@@ -26,6 +32,7 @@ Leads from five sources, one inbox across five channels, AI drafts a person appr
 
 [Live demo](https://growthdesk.narasimhasn.com) (read-only, fake data) · [Phase 1 walkthrough](https://youtu.be/q33RtaTsroM) · [Phase 2 walkthrough](https://youtu.be/cu-nzI5Ehmw) · [Code](https://github.com/narasimhasn06/growthdesk) · [Release v2.0.0](https://github.com/narasimhasn06/growthdesk/releases/tag/v2.0.0)
 
+
 ### ClaimsDesk: AI claims document automation
 AI reads insurance payment documents (EOBs), code checks them, and a person approves the doubtful ones. **Phase 2 shipped:**
 
@@ -37,6 +44,7 @@ AI reads insurance payment documents (EOBs), code checks them, and a person appr
 **Results:** 180/180 fields read correctly on 15 test documents · 248 + 5 end-to-end tests in CI on every push
 
 [Live demo](https://claimsdesk-iota.vercel.app) (read-only, fake data) · [4-min walkthrough](https://youtu.be/Zo57JuzoX4Q) · [Code](https://github.com/narasimhasn06/claimsdesk) · [Release v2.0.0](https://github.com/narasimhasn06/claimsdesk/releases/tag/v2.0.0)
+
 
 ### ServiceDesk: lead-to-payment automation
 A lead-to-payment system for a demo coaching business, built in public over 15 days. [Code](https://github.com/narasimhasn06/servicedesk) · [Walkthrough](https://youtu.be/DUWLKxACOVs)
