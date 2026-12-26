@@ -59,7 +59,7 @@ A lead-to-payment system for a demo coaching business, built in public over 15 d
 
 ## Tech
 
-`C#` `ASP.NET Core` `EF Core` `PostgreSQL` `SQL Server` `MySQL` `React` `n8n` `Docker` `GitHub Actions` `Playwright` `Microsoft.Extensions.AI` `Gemini` `OpenAI` `Twilio` `Razorpay` `Next.js` `YARP` `Brevo` `WhatsApp Cloud API` `ElevenLabs` `Telegram Bot API`
+`C#` `ASP.NET Core` `EF Core` `PostgreSQL` `SQL Server` `MySQL` `React` `n8n` `Docker` `GitHub Actions` `Playwright` `Microsoft.Extensions.AI` `Gemini` `OpenAI` `Twilio` `Razorpay` `Next.js` `YARP` `Brevo` `WhatsApp Cloud API` `ElevenLabs` `Telegram Bot API` `YouTube Data API` `Instagram Graph API` `LinkedIn API` `FFmpeg` `Cloudflare R2`
 
 ## Work with me
 
