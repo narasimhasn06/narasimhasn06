@@ -1,4 +1,4 @@
-# Hi, I'm Narasimha Murthy SN 馃憢
+# Hi, I'm Narasimha Murthy SN &#x1F44B;
 
 **I help small businesses stop copy-pasting: forms, CRM, database and AI connected with n8n and .NET.**
 
@@ -65,8 +65,8 @@ A lead-to-payment system for a demo coaching business, built in public over 15 d
 
 ## Work with me
 
-- 馃寪 Portfolio: [narasimhasn.com](https://narasimhasn.com)
-- 馃搮 Book a free intro call: [cal.com/narasimha-murthy-sn/intro-call](https://cal.com/narasimha-murthy-sn/intro-call)
-- 馃捈 LinkedIn: [linkedin.com/in/narasimha-murthy-sn](https://www.linkedin.com/in/narasimha-murthy-sn)
-- 馃煝 Fiverr: [fiverr.com/narasimhasn](https://www.fiverr.com/narasimhasn)
-- 鉁夛笍 narasimha.automation@outlook.com
+- &#x1F310; Portfolio: [narasimhasn.com](https://narasimhasn.com)
+- &#x1F4C5; Book a free intro call: [cal.com/narasimha-murthy-sn/intro-call](https://cal.com/narasimha-murthy-sn/intro-call)
+- &#x1F4BC; LinkedIn: [linkedin.com/in/narasimha-murthy-sn](https://www.linkedin.com/in/narasimha-murthy-sn)
+- &#x1F7E2; Fiverr: [fiverr.com/narasimhasn](https://www.fiverr.com/narasimhasn)
+- &#x2709;&#xFE0F; narasimha.automation@outlook.com
