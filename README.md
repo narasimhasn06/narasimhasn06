@@ -1,4 +1,4 @@
-# Hi, I'm Narasimha 👋
+# Hi, I'm Narasimha Murthy SN 馃憢
 
 **I help small businesses stop copy-pasting: forms, CRM, database and AI connected with n8n and .NET.**
 
@@ -16,21 +16,23 @@
 ### SignalDesk: an AI content employee
 Reads the AI news every morning, checks the sources, writes the post, makes the Short, and publishes only after approval.
 
-[Live demo](https://signaldesk.narasimhasn.com) · [2-minute video](https://youtu.be/SQ6li9jQ6_A) · [Code](https://github.com/narasimhasn06/signaldesk)
+[Live demo](https://signaldesk.narasimhasn.com) 路 [2-minute video](https://youtu.be/SQ6li9jQ6_A) 路 [Code](https://github.com/narasimhasn06/signaldesk)
 
 
-### GrowthDesk: AI growth hub for leads, messages and calls
+### GrowthDesk: AI growth hub with agents you can stop
 
-Leads from five sources, one inbox across five channels, AI drafts a person approves, consent-safe journeys. **Phase 2 shipped:**
+Leads, messages, calls and orders for three demo businesses in one place. AI drafts, a second model checks, and a person approves. **All five phases shipped:**
 
-- An AI voice receptionist (ElevenLabs) that books and cancels valuations in the CRM diary
-- Every call filed with an AI summary, action items and a follow-up draft that waits for approval
-- A WhatsApp and Telegram bot in Arabic and English that hands over to staff
-- An AI texter that qualifies new leads and hands prices, legal or upset replies to a person
+- A team of AI agents (LangGraph) for triage, research and reports; a second model checks every text, and one switch stops them all
+- An MCP server, so Claude can search the CRM, add notes, move leads and write drafts, but not send
+- A morning briefing by Telegram and email, and voice notes that become Asana tasks
+- An AI voice receptionist (ElevenLabs) that books valuations, and a WhatsApp and Telegram bot in Arabic and English
+- Shopify orders, stock and recall, and Razorpay payments that grant access
+- A war room that replays failed webhooks without applying them twice
 
-**Results:** AI evaluation 90/100 vs 75 for rules alone · AI cost under $0.001 a call · 409 + 11 end-to-end tests in CI on every push
+**Results:** AI evaluation 90/100 vs 75 for rules alone 路 AI cost under $0.001 a call 路 970 .NET + 262 Python + 30 end-to-end tests in CI on every push
 
-[Live demo](https://growthdesk.narasimhasn.com) (read-only, fake data) · [Phase 1 walkthrough](https://youtu.be/q33RtaTsroM) · [Phase 2 walkthrough](https://youtu.be/cu-nzI5Ehmw) · [Code](https://github.com/narasimhasn06/growthdesk) · [Release v2.0.0](https://github.com/narasimhasn06/growthdesk/releases/tag/v2.0.0)
+[Live demo](https://growthdesk.narasimhasn.com) (read-only, fake data) 路 [Latest video (3 min)](https://youtu.be/_1retGxkvm8) 路 [Case study](https://github.com/narasimhasn06/growthdesk/blob/main/docs/case-studies/06-growthdesk.md) 路 [Code](https://github.com/narasimhasn06/growthdesk) 路 [Release v5.0.0](https://github.com/narasimhasn06/growthdesk/releases/tag/v5.0.0)
 
 
 ### ClaimsDesk: AI claims document automation
@@ -41,13 +43,13 @@ AI reads insurance payment documents (EOBs), code checks them, and a person appr
 - An AI assistant for staff that cites claims and refuses off-topic questions (15/15)
 - PDF and Excel reports; the Claims service on Postgres, SQL Server and MySQL
 
-**Results:** 180/180 fields read correctly on 15 test documents · 248 + 5 end-to-end tests in CI on every push
+**Results:** 180/180 fields read correctly on 15 test documents 路 248 + 5 end-to-end tests in CI on every push
 
-[Live demo](https://claimsdesk-iota.vercel.app) (read-only, fake data) · [4-min walkthrough](https://youtu.be/Zo57JuzoX4Q) · [Code](https://github.com/narasimhasn06/claimsdesk) · [Release v2.0.0](https://github.com/narasimhasn06/claimsdesk/releases/tag/v2.0.0)
+[Live demo](https://claimsdesk-iota.vercel.app) (read-only, fake data) 路 [4-min walkthrough](https://youtu.be/Zo57JuzoX4Q) 路 [Code](https://github.com/narasimhasn06/claimsdesk) 路 [Release v2.0.0](https://github.com/narasimhasn06/claimsdesk/releases/tag/v2.0.0)
 
 
 ### ServiceDesk: lead-to-payment automation
-A lead-to-payment system for a demo coaching business, built in public over 15 days. [Code](https://github.com/narasimhasn06/servicedesk) · [Walkthrough](https://youtu.be/DUWLKxACOVs)
+A lead-to-payment system for a demo coaching business, built in public over 15 days. [Code](https://github.com/narasimhasn06/servicedesk) 路 [Walkthrough](https://youtu.be/DUWLKxACOVs)
 
 | Case study | Result |
 |---|---|
@@ -55,16 +57,16 @@ A lead-to-payment system for a demo coaching business, built in public over 15 d
 | n8n lead automation | First reply to a new enquiry in under a minute, no manual CRM entry |
 | Razorpay payments | Signed, idempotent webhooks; bookings marked Paid automatically |
 | AI lead triage | 20/20 on a labelled test set; no contact details sent to the AI |
-| SQL tuning | Dashboard query 5x faster (70 ms → 14 ms) |
+| SQL tuning | Dashboard query 5x faster (70 ms 鈫?14 ms) |
 
 ## Tech
 
-`C#` `ASP.NET Core` `EF Core` `PostgreSQL` `SQL Server` `MySQL` `React` `n8n` `Docker` `GitHub Actions` `Playwright` `Microsoft.Extensions.AI` `Gemini` `OpenAI` `Twilio` `Razorpay` `Next.js` `YARP` `Brevo` `WhatsApp Cloud API` `ElevenLabs` `Telegram Bot API` `YouTube Data API` `Instagram Graph API` `LinkedIn API` `FFmpeg` `Cloudflare R2`
+`C#` `ASP.NET Core` `EF Core` `PostgreSQL` `SQL Server` `MySQL` `React` `n8n` `Docker` `GitHub Actions` `Playwright` `Microsoft.Extensions.AI` `MCP` `LangGraph` `FastAPI` `pgvector` `Gemini` `OpenAI` `Twilio` `Razorpay` `Shopify` `Next.js` `YARP` `Brevo` `WhatsApp Cloud API` `ElevenLabs` `Telegram Bot API` `YouTube Data API` `Instagram Graph API` `LinkedIn API` `FFmpeg` `Cloudflare R2`
 
 ## Work with me
 
-- 🌐 Portfolio: [narasimhasn.com](https://narasimhasn.com)
-- 📅 Book a free intro call: [cal.com/narasimha-murthy-sn/intro-call](https://cal.com/narasimha-murthy-sn/intro-call)
-- 💼 LinkedIn: [linkedin.com/in/narasimha-murthy-sn](https://www.linkedin.com/in/narasimha-murthy-sn)
-- 🟢 Fiverr: [fiverr.com/narasimhasn](https://www.fiverr.com/narasimhasn)
-- ✉️ narasimha.automation@outlook.com
+- 馃寪 Portfolio: [narasimhasn.com](https://narasimhasn.com)
+- 馃搮 Book a free intro call: [cal.com/narasimha-murthy-sn/intro-call](https://cal.com/narasimha-murthy-sn/intro-call)
+- 馃捈 LinkedIn: [linkedin.com/in/narasimha-murthy-sn](https://www.linkedin.com/in/narasimha-murthy-sn)
+- 馃煝 Fiverr: [fiverr.com/narasimhasn](https://www.fiverr.com/narasimhasn)
+- 鉁夛笍 narasimha.automation@outlook.com
